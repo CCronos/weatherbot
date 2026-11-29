@@ -190851,13 +190851,17 @@
           10.0
         ]
       },
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
-      "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "resolved": true,
+      "actual_temp": 11.0,
+      "winning_bucket": "Will the highest temperature in London be 12°C on November 28?",
+      "pick_won": false,
+      "forecast_error": -0.3,
+      "resolved_at": "2026-11-29T05:59:50.740441+00:00",
+      "crps": 0.3969,
+      "winning_range": [
+        12.0,
+        12.0
+      ]
     },
     {
       "slug": "paris",
@@ -190921,13 +190925,17 @@
           2.0
         ]
       },
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
-      "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "resolved": true,
+      "actual_temp": 0.9,
+      "winning_bucket": "Will the highest temperature in Munich be 1°C on November 28?",
+      "pick_won": false,
+      "forecast_error": 3.1,
+      "resolved_at": "2026-11-29T05:59:51.082801+00:00",
+      "crps": 2.228,
+      "winning_range": [
+        1.0,
+        1.0
+      ]
     },
     {
       "slug": "ankara",
@@ -191015,13 +191023,17 @@
           1.0
         ]
       },
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
-      "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "resolved": true,
+      "actual_temp": 1.9,
+      "winning_bucket": "Will the highest temperature in Amsterdam be 2°C on November 28?",
+      "pick_won": false,
+      "forecast_error": 0.8,
+      "resolved_at": "2026-11-29T05:59:51.393764+00:00",
+      "crps": 0.5307,
+      "winning_range": [
+        2.0,
+        2.0
+      ]
     },
     {
       "slug": "warsaw",
@@ -191179,13 +191191,17 @@
           8.0
         ]
       },
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
-      "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "resolved": true,
+      "actual_temp": 8.9,
+      "winning_bucket": "Will the highest temperature in Milan be 9°C on November 28?",
+      "pick_won": false,
+      "forecast_error": 1.4,
+      "resolved_at": "2026-11-29T05:59:51.896645+00:00",
+      "crps": 0.8336,
+      "winning_range": [
+        9.0,
+        9.0
+      ]
     },
     {
       "slug": "helsinki",
@@ -191601,13 +191617,17 @@
           8.0
         ]
       },
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
-      "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "resolved": true,
+      "actual_temp": 9.0,
+      "winning_bucket": "Will the highest temperature in Toronto be 9°C on November 28?",
+      "pick_won": false,
+      "forecast_error": 0.5,
+      "resolved_at": "2026-11-29T05:59:53.250843+00:00",
+      "crps": 0.4363,
+      "winning_range": [
+        9.0,
+        9.0
+      ]
     },
     {
       "slug": "sao-paulo",
@@ -191634,13 +191654,17 @@
           24.0
         ]
       },
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
-      "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "resolved": true,
+      "actual_temp": 20.0,
+      "winning_bucket": "Will the highest temperature in Sao Paulo be 20°C on November 28?",
+      "pick_won": false,
+      "forecast_error": 4.9,
+      "resolved_at": "2026-11-29T05:59:53.577025+00:00",
+      "crps": 3.9966,
+      "winning_range": [
+        20.0,
+        20.0
+      ]
     },
     {
       "slug": "buenos-aires",
@@ -191654,13 +191678,17 @@
       "peak_final": 31.1,
       "sigma": 1.603,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 34.9,
+      "winning_bucket": "Will the highest temperature in Buenos Aires be 35°C on November 28?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": -3.8,
+      "resolved_at": "2026-11-29T05:59:53.889598+00:00",
+      "crps": 2.9051,
+      "winning_range": [
+        35.0,
+        35.0
+      ]
     },
     {
       "slug": "austin",
@@ -192685,6 +192713,218 @@
       "model_peak": 25.9,
       "empirico_peak": 19.1,
       "peak_final": 22.8,
+      "sigma": 1.603,
+      "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "nyc",
+      "name": "New York City",
+      "station": "KLGA",
+      "unit": "F",
+      "fecha_mercado": "2026-11-29",
+      "logged_at": "2026-11-29T05:57:33.366385+00:00",
+      "model_peak": 53.6,
+      "empirico_peak": 55.0,
+      "peak_final": 54.9,
+      "sigma": 3.048,
+      "mejor_bucket": {
+        "bucket": "54-55F",
+        "price": 0.061,
+        "prob": 0.129,
+        "ev": 1.118,
+        "kelly": 0.0182,
+        "volume": 1230.0,
+        "confianza": "cautela",
+        "market_id": "7388569",
+        "range": [
+          54.0,
+          55.0
+        ]
+      },
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "miami",
+      "name": "Miami",
+      "station": "KMIA",
+      "unit": "F",
+      "fecha_mercado": "2026-11-29",
+      "logged_at": "2026-11-29T05:57:35.001530+00:00",
+      "model_peak": 77.1,
+      "empirico_peak": 73.3,
+      "peak_final": 75.8,
+      "sigma": 3.048,
+      "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "atlanta",
+      "name": "Atlanta",
+      "station": "KATL",
+      "unit": "F",
+      "fecha_mercado": "2026-11-29",
+      "logged_at": "2026-11-29T05:57:37.366760+00:00",
+      "model_peak": 60.9,
+      "empirico_peak": 58.1,
+      "peak_final": 60.1,
+      "sigma": 3.048,
+      "mejor_bucket": {
+        "bucket": "58-59F",
+        "price": 0.065,
+        "prob": 0.114,
+        "ev": 0.749,
+        "kelly": 0.013,
+        "volume": 2034.0,
+        "confianza": "cautela",
+        "market_id": "7388644",
+        "range": [
+          58.0,
+          59.0
+        ]
+      },
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "london",
+      "name": "London",
+      "station": "EGLC",
+      "unit": "C",
+      "fecha_mercado": "2026-11-29",
+      "logged_at": "2026-11-29T05:57:41.255087+00:00",
+      "model_peak": 11.8,
+      "empirico_peak": 11.2,
+      "peak_final": 11.8,
+      "sigma": 1.603,
+      "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "toronto",
+      "name": "Toronto",
+      "station": "CYYZ",
+      "unit": "C",
+      "fecha_mercado": "2026-11-29",
+      "logged_at": "2026-11-29T05:57:53.499933+00:00",
+      "model_peak": 8.5,
+      "empirico_peak": 9.8,
+      "peak_final": 9.5,
+      "sigma": 1.603,
+      "mejor_bucket": {
+        "bucket": "8C",
+        "price": 0.075,
+        "prob": 0.16,
+        "ev": 1.137,
+        "kelly": 0.0231,
+        "volume": 1601.0,
+        "confianza": "cautela",
+        "market_id": "7389848",
+        "range": [
+          8.0,
+          8.0
+        ]
+      },
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "sao-paulo",
+      "name": "Sao Paulo",
+      "station": "SBGR",
+      "unit": "C",
+      "fecha_mercado": "2026-11-29",
+      "logged_at": "2026-11-29T05:57:54.054425+00:00",
+      "model_peak": 24.8,
+      "empirico_peak": 26.5,
+      "peak_final": 25.9,
+      "sigma": 1.603,
+      "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "buenos-aires",
+      "name": "Buenos Aires",
+      "station": "SAEZ",
+      "unit": "C",
+      "fecha_mercado": "2026-11-29",
+      "logged_at": "2026-11-29T05:57:54.665307+00:00",
+      "model_peak": 34.3,
+      "empirico_peak": 31.9,
+      "peak_final": 33.4,
+      "sigma": 1.603,
+      "mejor_bucket": {
+        "bucket": "33C",
+        "price": 0.068,
+        "prob": 0.238,
+        "ev": 2.494,
+        "kelly": 0.0455,
+        "volume": 1964.0,
+        "confianza": "cautela",
+        "market_id": "7389835",
+        "range": [
+          33.0,
+          33.0
+        ]
+      },
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "panama-city",
+      "name": "Panama City",
+      "station": "MPMG",
+      "unit": "C",
+      "fecha_mercado": "2026-11-29",
+      "logged_at": "2026-11-29T05:58:03.846897+00:00",
+      "model_peak": 33.0,
+      "empirico_peak": 32.3,
+      "peak_final": 32.9,
       "sigma": 1.603,
       "mejor_bucket": null,
       "resolved": false,
