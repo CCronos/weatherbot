@@ -191398,13 +191398,17 @@
       "peak_final": 51.0,
       "sigma": 3.048,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 52.1,
+      "winning_bucket": "Will the highest temperature in New York City be between 52-53°F on November 28?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": -1.1,
+      "resolved_at": "2026-11-29T15:25:46.136486+00:00",
+      "crps": 0.869,
+      "winning_range": [
+        52.0,
+        53.0
+      ]
     },
     {
       "slug": "chicago",
@@ -191418,13 +191422,17 @@
       "peak_final": 50.9,
       "sigma": 3.048,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 54.1,
+      "winning_bucket": "Will the highest temperature in Chicago be between 54-55°F on November 28?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": -3.2,
+      "resolved_at": "2026-11-29T15:25:46.523734+00:00",
+      "crps": 1.9418,
+      "winning_range": [
+        54.0,
+        55.0
+      ]
     },
     {
       "slug": "miami",
@@ -191438,13 +191446,17 @@
       "peak_final": 71.6,
       "sigma": 3.048,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 73.1,
+      "winning_bucket": "Will the highest temperature in Miami be between 72-73°F on November 28?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": -1.5,
+      "resolved_at": "2026-11-29T15:25:46.867198+00:00",
+      "crps": 1.001,
+      "winning_range": [
+        72.0,
+        73.0
+      ]
     },
     {
       "slug": "dallas",
@@ -191471,13 +191483,17 @@
           69.0
         ]
       },
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
-      "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "resolved": true,
+      "actual_temp": 71.2,
+      "winning_bucket": "Will the highest temperature in Dallas be between 70-71°F on November 28?",
+      "pick_won": false,
+      "forecast_error": -3.6,
+      "resolved_at": "2026-11-29T15:25:47.209314+00:00",
+      "crps": 2.2358,
+      "winning_range": [
+        70.0,
+        71.0
+      ]
     },
     {
       "slug": "seattle",
@@ -191491,13 +191507,17 @@
       "peak_final": 52.9,
       "sigma": 3.048,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 47.0,
+      "winning_bucket": "Will the highest temperature in Seattle be between 46-47°F on November 28?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": 5.9,
+      "resolved_at": "2026-11-29T15:25:47.519974+00:00",
+      "crps": 4.2417,
+      "winning_range": [
+        46.0,
+        47.0
+      ]
     },
     {
       "slug": "atlanta",
@@ -191511,13 +191531,17 @@
       "peak_final": 55.3,
       "sigma": 3.048,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 62.2,
+      "winning_bucket": "Will the highest temperature in Atlanta be between 62-63°F on November 28?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": -6.9,
+      "resolved_at": "2026-11-29T15:25:47.831712+00:00",
+      "crps": 5.2052,
+      "winning_range": [
+        62.0,
+        63.0
+      ]
     },
     {
       "slug": "houston",
@@ -191531,13 +191555,17 @@
       "peak_final": 66.6,
       "sigma": 3.048,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 76.9,
+      "winning_bucket": "Will the highest temperature in Houston be between 76-77°F on November 28?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": -10.3,
+      "resolved_at": "2026-11-29T15:25:48.157698+00:00",
+      "crps": 8.5809,
+      "winning_range": [
+        76.0,
+        77.0
+      ]
     },
     {
       "slug": "los-angeles",
@@ -191551,13 +191579,17 @@
       "peak_final": 72.4,
       "sigma": 3.048,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 74.0,
+      "winning_bucket": "Will the highest temperature in Los Angeles be between 74-75°F on November 28?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": -1.6,
+      "resolved_at": "2026-11-29T15:25:48.487161+00:00",
+      "crps": 1.0399,
+      "winning_range": [
+        74.0,
+        75.0
+      ]
     },
     {
       "slug": "denver",
@@ -191584,13 +191616,17 @@
           999.0
         ]
       },
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
-      "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "resolved": true,
+      "actual_temp": 61.4,
+      "winning_bucket": "Will the highest temperature in Denver be 60°F or higher on November 28?",
+      "pick_won": true,
+      "forecast_error": 1.3,
+      "resolved_at": "2026-11-29T15:25:48.789276+00:00",
+      "crps": 0.9302,
+      "winning_range": [
+        60.0,
+        999.0
+      ]
     },
     {
       "slug": "toronto",
@@ -191702,13 +191738,17 @@
       "peak_final": 65.2,
       "sigma": 3.048,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 74.9,
+      "winning_bucket": "Will the highest temperature in Austin be between 74-75°F on November 28?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": -9.7,
+      "resolved_at": "2026-11-29T15:25:49.112011+00:00",
+      "crps": 7.9816,
+      "winning_range": [
+        74.0,
+        75.0
+      ]
     },
     {
       "slug": "san-francisco",
@@ -191735,13 +191775,17 @@
           69.0
         ]
       },
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
-      "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "resolved": true,
+      "actual_temp": 63.0,
+      "winning_bucket": "Will the highest temperature in San Francisco be between 62-63°F on November 28?",
+      "pick_won": false,
+      "forecast_error": 2.2,
+      "resolved_at": "2026-11-29T15:25:49.584712+00:00",
+      "crps": 1.3197,
+      "winning_range": [
+        62.0,
+        63.0
+      ]
     },
     {
       "slug": "mexico-city",
@@ -191755,13 +191799,17 @@
       "peak_final": 12.3,
       "sigma": 1.603,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 12.0,
+      "winning_bucket": "Will the highest temperature in Mexico City be 12°C on November 28?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": 0.3,
+      "resolved_at": "2026-11-29T15:25:50.058446+00:00",
+      "crps": 0.3969,
+      "winning_range": [
+        12.0,
+        12.0
+      ]
     },
     {
       "slug": "panama-city",
@@ -191775,13 +191823,17 @@
       "peak_final": 31.7,
       "sigma": 1.603,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 33.9,
+      "winning_bucket": "Will the highest temperature in Panama City be 34°C on November 28?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": -2.2,
+      "resolved_at": "2026-11-29T15:25:50.548786+00:00",
+      "crps": 1.4205,
+      "winning_range": [
+        34.0,
+        34.0
+      ]
     },
     {
       "slug": "seoul",
@@ -192927,6 +192979,331 @@
       "peak_final": 32.9,
       "sigma": 1.603,
       "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "chicago",
+      "name": "Chicago",
+      "station": "KORD",
+      "unit": "F",
+      "fecha_mercado": "2026-11-29",
+      "logged_at": "2026-11-29T15:22:56.574231+00:00",
+      "model_peak": 46.6,
+      "empirico_peak": 49.6,
+      "peak_final": 48.7,
+      "sigma": 3.048,
+      "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "dallas",
+      "name": "Dallas",
+      "station": "KDAL",
+      "unit": "F",
+      "fecha_mercado": "2026-11-29",
+      "logged_at": "2026-11-29T15:22:57.617575+00:00",
+      "model_peak": 64.9,
+      "empirico_peak": 64.1,
+      "peak_final": 65.1,
+      "sigma": 3.048,
+      "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "seattle",
+      "name": "Seattle",
+      "station": "KSEA",
+      "unit": "F",
+      "fecha_mercado": "2026-11-29",
+      "logged_at": "2026-11-29T15:22:58.157048+00:00",
+      "model_peak": 49.6,
+      "empirico_peak": 55.6,
+      "peak_final": 53.2,
+      "sigma": 3.048,
+      "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "houston",
+      "name": "Houston",
+      "station": "KHOU",
+      "unit": "F",
+      "fecha_mercado": "2026-11-29",
+      "logged_at": "2026-11-29T15:22:59.247215+00:00",
+      "model_peak": 69.9,
+      "empirico_peak": 74.6,
+      "peak_final": 72.8,
+      "sigma": 3.048,
+      "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "los-angeles",
+      "name": "Los Angeles",
+      "station": "KLAX",
+      "unit": "F",
+      "fecha_mercado": "2026-11-29",
+      "logged_at": "2026-11-29T15:23:00.669729+00:00",
+      "model_peak": 70.4,
+      "empirico_peak": 64.2,
+      "peak_final": 67.9,
+      "sigma": 3.048,
+      "mejor_bucket": {
+        "bucket": "68-69F",
+        "price": 0.0695,
+        "prob": 0.128,
+        "ev": 0.839,
+        "kelly": 0.0157,
+        "volume": 1466.0,
+        "confianza": "cautela",
+        "market_id": "7389604",
+        "range": [
+          68.0,
+          69.0
+        ]
+      },
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "denver",
+      "name": "Denver",
+      "station": "KBKF",
+      "unit": "F",
+      "fecha_mercado": "2026-11-29",
+      "logged_at": "2026-11-29T15:23:01.199773+00:00",
+      "model_peak": 49.5,
+      "empirico_peak": 49.0,
+      "peak_final": 49.8,
+      "sigma": 3.048,
+      "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "seoul",
+      "name": "Seoul",
+      "station": "RKSI",
+      "unit": "C",
+      "fecha_mercado": "2026-11-30",
+      "logged_at": "2026-11-29T15:23:12.807354+00:00",
+      "model_peak": 14.6,
+      "empirico_peak": 11.8,
+      "peak_final": 13.5,
+      "sigma": 1.603,
+      "mejor_bucket": {
+        "bucket": "14C",
+        "price": 0.185,
+        "prob": 0.234,
+        "ev": 0.263,
+        "kelly": 0.0149,
+        "volume": 6825.0,
+        "confianza": "moderado",
+        "market_id": "7412122",
+        "range": [
+          14.0,
+          14.0
+        ]
+      },
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "tokyo",
+      "name": "Tokyo",
+      "station": "RJTT",
+      "unit": "C",
+      "fecha_mercado": "2026-11-30",
+      "logged_at": "2026-11-29T15:23:20.102476+00:00",
+      "model_peak": 15.4,
+      "empirico_peak": 11.1,
+      "peak_final": 13.5,
+      "sigma": 1.603,
+      "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "wellington",
+      "name": "Wellington",
+      "station": "NZWN",
+      "unit": "C",
+      "fecha_mercado": "2026-11-30",
+      "logged_at": "2026-11-29T15:23:38.323514+00:00",
+      "model_peak": 19.8,
+      "empirico_peak": 18.1,
+      "peak_final": 19.2,
+      "sigma": 1.603,
+      "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "austin",
+      "name": "Austin",
+      "station": "KAUS",
+      "unit": "F",
+      "fecha_mercado": "2026-11-29",
+      "logged_at": "2026-11-29T15:23:41.171848+00:00",
+      "model_peak": 64.3,
+      "empirico_peak": 68.6,
+      "peak_final": 67.0,
+      "sigma": 3.048,
+      "mejor_bucket": {
+        "bucket": "66-67F",
+        "price": 0.065,
+        "prob": 0.129,
+        "ev": 0.978,
+        "kelly": 0.017,
+        "volume": 4044.0,
+        "confianza": "cautela",
+        "market_id": "7388685",
+        "range": [
+          66.0,
+          67.0
+        ]
+      },
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "san-francisco",
+      "name": "San Francisco",
+      "station": "KSFO",
+      "unit": "F",
+      "fecha_mercado": "2026-11-29",
+      "logged_at": "2026-11-29T15:23:41.698800+00:00",
+      "model_peak": 63.1,
+      "empirico_peak": 67.3,
+      "peak_final": 65.8,
+      "sigma": 3.048,
+      "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "mexico-city",
+      "name": "Mexico City",
+      "station": "MMMX",
+      "unit": "C",
+      "fecha_mercado": "2026-11-29",
+      "logged_at": "2026-11-29T15:23:42.206434+00:00",
+      "model_peak": 20.8,
+      "empirico_peak": 19.4,
+      "peak_final": 20.4,
+      "sigma": 1.603,
+      "mejor_bucket": {
+        "bucket": "21C",
+        "price": 0.165,
+        "prob": 0.229,
+        "ev": 0.387,
+        "kelly": 0.0191,
+        "volume": 1682.0,
+        "confianza": "moderado",
+        "market_id": "7389863",
+        "range": [
+          21.0,
+          21.0
+        ]
+      },
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "busan",
+      "name": "Busan",
+      "station": "RKPK",
+      "unit": "C",
+      "fecha_mercado": "2026-11-30",
+      "logged_at": "2026-11-29T15:23:55.945908+00:00",
+      "model_peak": 18.2,
+      "empirico_peak": 8.0,
+      "peak_final": 13.4,
+      "sigma": 1.603,
+      "mejor_bucket": {
+        "bucket": "16C",
+        "price": 0.06,
+        "prob": 0.069,
+        "ev": 0.142,
+        "kelly": 0.0023,
+        "volume": 2716.0,
+        "confianza": "cautela",
+        "market_id": "7412408",
+        "range": [
+          16.0,
+          16.0
+        ]
+      },
       "resolved": false,
       "actual_temp": null,
       "winning_bucket": null,
