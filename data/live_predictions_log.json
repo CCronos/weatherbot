@@ -204940,13 +204940,17 @@
       "peak_final": 20.5,
       "sigma": 1.603,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 19.0,
+      "winning_bucket": "Will the highest temperature in Wellington be 19°C on December 8?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": 1.5,
+      "resolved_at": "2026-12-09T02:25:01.189698+00:00",
+      "crps": 0.897,
+      "winning_range": [
+        19.0,
+        19.0
+      ]
     },
     {
       "slug": "austin",
@@ -205093,13 +205097,17 @@
       "peak_final": null,
       "sigma": null,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 2.0,
+      "winning_bucket": "Will the highest temperature in Paris be 4°C on December 8?",
       "pick_won": null,
       "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "resolved_at": "2026-12-09T02:25:01.334370+00:00",
+      "crps": null,
+      "winning_range": [
+        4.0,
+        4.0
+      ]
     },
     {
       "slug": "munich",
@@ -205113,13 +205121,17 @@
       "peak_final": -0.5,
       "sigma": 1.603,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 0.0,
+      "winning_bucket": "Will the highest temperature in Munich be 0°C on December 8?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": -0.5,
+      "resolved_at": "2026-12-09T02:25:01.478533+00:00",
+      "crps": 0.4363,
+      "winning_range": [
+        0.0,
+        0.0
+      ]
     },
     {
       "slug": "ankara",
@@ -205133,13 +205145,17 @@
       "peak_final": 1.6,
       "sigma": 1.603,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": -1.0,
+      "winning_bucket": "Will the highest temperature in Ankara be 0°C on December 8?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": 2.6,
+      "resolved_at": "2026-12-09T02:25:01.656727+00:00",
+      "crps": 1.7663,
+      "winning_range": [
+        0.0,
+        0.0
+      ]
     },
     {
       "slug": "madrid",
@@ -205153,13 +205169,17 @@
       "peak_final": 11.3,
       "sigma": 1.603,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 12.0,
+      "winning_bucket": "Will the highest temperature in Madrid be 13°C on December 8?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": -0.7,
+      "resolved_at": "2026-12-09T02:25:01.779000+00:00",
+      "crps": 0.4947,
+      "winning_range": [
+        13.0,
+        13.0
+      ]
     },
     {
       "slug": "warsaw",
@@ -205186,13 +205206,17 @@
           2.0
         ]
       },
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
-      "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "resolved": true,
+      "actual_temp": 3.0,
+      "winning_bucket": "Will the highest temperature in Warsaw be 3°C on December 8?",
+      "pick_won": false,
+      "forecast_error": -0.4,
+      "resolved_at": "2026-12-09T02:25:01.911767+00:00",
+      "crps": 0.4948,
+      "winning_range": [
+        3.0,
+        3.0
+      ]
     },
     {
       "slug": "seoul",
@@ -205206,13 +205230,17 @@
       "peak_final": 8.5,
       "sigma": 1.603,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 7.0,
+      "winning_bucket": "Will the highest temperature in Seoul (Incheon) be 7°C on December 8?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": 1.5,
+      "resolved_at": "2026-12-09T02:25:02.154242+00:00",
+      "crps": 0.897,
+      "winning_range": [
+        7.0,
+        7.0
+      ]
     },
     {
       "slug": "tokyo",
@@ -205239,13 +205267,17 @@
           21.0
         ]
       },
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
-      "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "resolved": true,
+      "actual_temp": 19.0,
+      "winning_bucket": "Will the highest temperature in Tokyo be 19°C on December 8?",
+      "pick_won": false,
+      "forecast_error": 0.7,
+      "resolved_at": "2026-12-09T02:25:02.283349+00:00",
+      "crps": 0.4947,
+      "winning_range": [
+        19.0,
+        19.0
+      ]
     },
     {
       "slug": "taipei",
@@ -205259,13 +205291,17 @@
       "peak_final": 30.3,
       "sigma": 1.603,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 31.9,
+      "winning_bucket": "Will the highest temperature in Taipei be 32°C on December 8?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": -1.6,
+      "resolved_at": "2026-12-09T02:25:02.522867+00:00",
+      "crps": 0.9637,
+      "winning_range": [
+        32.0,
+        32.0
+      ]
     },
     {
       "slug": "shanghai",
@@ -205279,13 +205315,17 @@
       "peak_final": 12.0,
       "sigma": 1.603,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 11.9,
+      "winning_bucket": "Will the highest temperature in Shanghai be 12°C on December 8?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": 0.1,
+      "resolved_at": "2026-12-09T02:25:02.651106+00:00",
+      "crps": 0.3771,
+      "winning_range": [
+        12.0,
+        12.0
+      ]
     },
     {
       "slug": "chengdu",
@@ -205312,13 +205352,17 @@
           13.0
         ]
       },
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
-      "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "resolved": true,
+      "actual_temp": 12.0,
+      "winning_bucket": "Will the highest temperature in Chengdu be 12°C on December 8?",
+      "pick_won": false,
+      "forecast_error": 0.5,
+      "resolved_at": "2026-12-09T02:25:02.822128+00:00",
+      "crps": 0.5128,
+      "winning_range": [
+        12.0,
+        12.0
+      ]
     },
     {
       "slug": "beijing",
@@ -205345,13 +205389,17 @@
           2.0
         ]
       },
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
-      "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "resolved": true,
+      "actual_temp": 2.0,
+      "winning_bucket": "Will the highest temperature in Beijing be 2°C on December 8?",
+      "pick_won": true,
+      "forecast_error": -1.4,
+      "resolved_at": "2026-12-09T02:25:02.957054+00:00",
+      "crps": 0.8336,
+      "winning_range": [
+        2.0,
+        2.0
+      ]
     },
     {
       "slug": "singapore",
@@ -205365,13 +205413,17 @@
       "peak_final": 32.5,
       "sigma": 1.603,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 32.0,
+      "winning_bucket": "Will the highest temperature in Singapore be 32°C on December 8?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": 0.5,
+      "resolved_at": "2026-12-09T02:25:03.085052+00:00",
+      "crps": 0.4363,
+      "winning_range": [
+        32.0,
+        32.0
+      ]
     },
     {
       "slug": "kuala-lumpur",
@@ -205398,13 +205450,17 @@
           32.0
         ]
       },
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
-      "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "resolved": true,
+      "actual_temp": 32.9,
+      "winning_bucket": "Will the highest temperature in Kuala Lumpur be 34°C on December 8?",
+      "pick_won": false,
+      "forecast_error": -1.1,
+      "resolved_at": "2026-12-09T02:25:03.411146+00:00",
+      "crps": 0.6645,
+      "winning_range": [
+        34.0,
+        34.0
+      ]
     },
     {
       "slug": "lucknow",
@@ -205418,13 +205474,17 @@
       "peak_final": 25.9,
       "sigma": 1.603,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 26.0,
+      "winning_bucket": "Will the highest temperature in Lucknow be 26°C on December 8?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": -0.1,
+      "resolved_at": "2026-12-09T02:25:03.537277+00:00",
+      "crps": 0.3771,
+      "winning_range": [
+        26.0,
+        26.0
+      ]
     },
     {
       "slug": "tel-aviv",
@@ -205451,13 +205511,17 @@
           16.0
         ]
       },
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
-      "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "resolved": true,
+      "actual_temp": 15.0,
+      "winning_bucket": "Will the highest temperature in Tel Aviv be 15°C on December 8?",
+      "pick_won": false,
+      "forecast_error": 2.1,
+      "resolved_at": "2026-12-09T02:25:03.655783+00:00",
+      "crps": 1.3385,
+      "winning_range": [
+        15.0,
+        15.0
+      ]
     },
     {
       "slug": "sao-paulo",
@@ -205557,13 +205621,17 @@
           6.0
         ]
       },
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
-      "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "resolved": true,
+      "actual_temp": 8.0,
+      "winning_bucket": "Will the highest temperature in Milan be 8°C on December 8?",
+      "pick_won": false,
+      "forecast_error": -1.9,
+      "resolved_at": "2026-12-09T02:25:03.980042+00:00",
+      "crps": 1.181,
+      "winning_range": [
+        8.0,
+        8.0
+      ]
     },
     {
       "slug": "helsinki",
@@ -205577,13 +205645,17 @@
       "peak_final": 2.9,
       "sigma": 1.603,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 2.0,
+      "winning_bucket": "Will the highest temperature in Helsinki be 2°C on December 8?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": 0.9,
+      "resolved_at": "2026-12-09T02:25:04.118763+00:00",
+      "crps": 0.5711,
+      "winning_range": [
+        2.0,
+        2.0
+      ]
     },
     {
       "slug": "istanbul",
@@ -205599,11 +205671,15 @@
       "mejor_bucket": null,
       "resolved": false,
       "actual_temp": null,
-      "winning_bucket": null,
+      "winning_bucket": "Will the highest temperature in Istanbul be 4°C on December 8?",
       "pick_won": null,
       "forecast_error": null,
       "resolved_at": null,
-      "crps": null
+      "crps": null,
+      "winning_range": [
+        4.0,
+        4.0
+      ]
     },
     {
       "slug": "moscow",
@@ -205630,13 +205706,17 @@
           1.0
         ]
       },
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
-      "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "resolved": true,
+      "actual_temp": 0.0,
+      "winning_bucket": "Will the highest temperature in Moscow be 0°C on December 8?",
+      "pick_won": false,
+      "forecast_error": 0.9,
+      "resolved_at": "2026-12-09T02:25:04.353420+00:00",
+      "crps": 0.5711,
+      "winning_range": [
+        0.0,
+        0.0
+      ]
     },
     {
       "slug": "jeddah",
@@ -205650,13 +205730,17 @@
       "peak_final": 28.1,
       "sigma": 1.603,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 28.0,
+      "winning_bucket": "Will the highest temperature in Jeddah be 28°C on December 8?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": 0.1,
+      "resolved_at": "2026-12-09T02:25:04.471496+00:00",
+      "crps": 0.3771,
+      "winning_range": [
+        28.0,
+        28.0
+      ]
     },
     {
       "slug": "karachi",
@@ -205683,13 +205767,17 @@
           30.0
         ]
       },
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
-      "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "resolved": true,
+      "actual_temp": 27.0,
+      "winning_bucket": "Will the highest temperature in Karachi be 28°C on December 8?",
+      "pick_won": false,
+      "forecast_error": 2.5,
+      "resolved_at": "2026-12-09T02:25:04.588061+00:00",
+      "crps": 1.6775,
+      "winning_range": [
+        28.0,
+        28.0
+      ]
     },
     {
       "slug": "hong-kong",
@@ -205736,13 +205824,17 @@
       "peak_final": 15.5,
       "sigma": 1.603,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 15.0,
+      "winning_bucket": "Will the highest temperature in Busan be 15°C on December 8?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": 0.5,
+      "resolved_at": "2026-12-09T02:25:04.768602+00:00",
+      "crps": 0.4363,
+      "winning_range": [
+        15.0,
+        15.0
+      ]
     },
     {
       "slug": "manila",
@@ -205769,13 +205861,17 @@
           34.0
         ]
       },
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
-      "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "resolved": true,
+      "actual_temp": 33.0,
+      "winning_bucket": "Will the highest temperature in Manila be 33°C on December 8?",
+      "pick_won": false,
+      "forecast_error": 0.2,
+      "resolved_at": "2026-12-09T02:25:04.973469+00:00",
+      "crps": 0.3846,
+      "winning_range": [
+        33.0,
+        33.0
+      ]
     },
     {
       "slug": "jakarta",
@@ -205809,13 +205905,17 @@
       "peak_final": 11.1,
       "sigma": 1.603,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 11.6,
+      "winning_bucket": "Will the highest temperature in Chongqing be 10°C on December 8?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": -0.5,
+      "resolved_at": "2026-12-09T02:25:05.133429+00:00",
+      "crps": 0.4363,
+      "winning_range": [
+        10.0,
+        10.0
+      ]
     },
     {
       "slug": "guangzhou",
@@ -205842,13 +205942,17 @@
           30.0
         ]
       },
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
-      "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "resolved": true,
+      "actual_temp": 29.0,
+      "winning_bucket": "Will the highest temperature in Guangzhou be 29°C on December 8?",
+      "pick_won": false,
+      "forecast_error": 0.4,
+      "resolved_at": "2026-12-09T02:25:05.354141+00:00",
+      "crps": 0.4142,
+      "winning_range": [
+        29.0,
+        29.0
+      ]
     },
     {
       "slug": "shenzhen",
@@ -205875,13 +205979,17 @@
           29.0
         ]
       },
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
-      "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "resolved": true,
+      "actual_temp": 27.9,
+      "winning_bucket": "Will the highest temperature in Shenzhen be 28°C on December 8?",
+      "pick_won": false,
+      "forecast_error": 0.4,
+      "resolved_at": "2026-12-09T02:25:05.509612+00:00",
+      "crps": 0.4142,
+      "winning_range": [
+        28.0,
+        28.0
+      ]
     },
     {
       "slug": "wuhan",
@@ -205895,13 +206003,17 @@
       "peak_final": 4.8,
       "sigma": 1.603,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 4.0,
+      "winning_bucket": "Will the highest temperature in Wuhan be 4°C on December 8?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": 0.8,
+      "resolved_at": "2026-12-09T02:25:05.652629+00:00",
+      "crps": 0.5307,
+      "winning_range": [
+        4.0,
+        4.0
+      ]
     },
     {
       "slug": "qingdao",
@@ -205915,13 +206027,17 @@
       "peak_final": 4.7,
       "sigma": 1.603,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 3.0,
+      "winning_bucket": "Will the highest temperature in Qingdao be 3°C on December 8?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": 1.7,
+      "resolved_at": "2026-12-09T02:25:05.777989+00:00",
+      "crps": 1.0333,
+      "winning_range": [
+        3.0,
+        3.0
+      ]
     },
     {
       "slug": "nyc",
@@ -206128,13 +206244,17 @@
       "peak_final": 10.2,
       "sigma": 1.603,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 9.9,
+      "winning_bucket": "Will the highest temperature in London be 10°C on December 8?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": 0.3,
+      "resolved_at": "2026-12-09T02:25:06.205811+00:00",
+      "crps": 0.3969,
+      "winning_range": [
+        10.0,
+        10.0
+      ]
     },
     {
       "slug": "amsterdam",
@@ -206148,13 +206268,17 @@
       "peak_final": 6.4,
       "sigma": 1.603,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 6.9,
+      "winning_bucket": "Will the highest temperature in Amsterdam be 7°C on December 8?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": -0.5,
+      "resolved_at": "2026-12-09T02:25:06.414292+00:00",
+      "crps": 0.4363,
+      "winning_range": [
+        7.0,
+        7.0
+      ]
     },
     {
       "slug": "seoul",
@@ -206467,13 +206591,17 @@
       "peak_final": 24.8,
       "sigma": 1.603,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 28.0,
+      "winning_bucket": "Will the highest temperature in Cape Town be 28°C on December 8?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": -3.2,
+      "resolved_at": "2026-12-09T02:25:06.690812+00:00",
+      "crps": 2.3231,
+      "winning_range": [
+        28.0,
+        28.0
+      ]
     },
     {
       "slug": "panama-city",
@@ -206677,6 +206805,477 @@
       "model_peak": 5.3,
       "empirico_peak": 4.4,
       "peak_final": 5.2,
+      "sigma": 1.603,
+      "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "london",
+      "name": "London",
+      "station": "EGLC",
+      "unit": "C",
+      "fecha_mercado": "2026-12-09",
+      "logged_at": "2026-12-09T02:17:44.308046+00:00",
+      "model_peak": 12.2,
+      "empirico_peak": 12.4,
+      "peak_final": 12.6,
+      "sigma": 1.603,
+      "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "paris",
+      "name": "Paris",
+      "station": "LFPG",
+      "unit": "C",
+      "fecha_mercado": "2026-12-09",
+      "logged_at": "2026-12-09T02:18:26.944819+00:00",
+      "model_peak": null,
+      "empirico_peak": null,
+      "peak_final": null,
+      "sigma": null,
+      "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "munich",
+      "name": "Munich",
+      "station": "EDDM",
+      "unit": "C",
+      "fecha_mercado": "2026-12-09",
+      "logged_at": "2026-12-09T02:19:09.716440+00:00",
+      "model_peak": null,
+      "empirico_peak": 3.5,
+      "peak_final": 3.8,
+      "sigma": 1.603,
+      "mejor_bucket": {
+        "bucket": "4C",
+        "price": 0.08,
+        "prob": 0.243,
+        "ev": 2.038,
+        "kelly": 0.0443,
+        "volume": 5329.0,
+        "confianza": "cautela",
+        "market_id": "7651271",
+        "range": [
+          4.0,
+          4.0
+        ]
+      },
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "ankara",
+      "name": "Ankara",
+      "station": "LTAC",
+      "unit": "C",
+      "fecha_mercado": "2026-12-09",
+      "logged_at": "2026-12-09T02:19:10.323939+00:00",
+      "model_peak": 0.9,
+      "empirico_peak": 1.2,
+      "peak_final": 1.3,
+      "sigma": 1.603,
+      "mejor_bucket": {
+        "bucket": "1C",
+        "price": 0.085,
+        "prob": 0.241,
+        "ev": 1.833,
+        "kelly": 0.0426,
+        "volume": 802.0,
+        "confianza": "cautela",
+        "market_id": "7651237",
+        "range": [
+          1.0,
+          1.0
+        ]
+      },
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "madrid",
+      "name": "Madrid",
+      "station": "LEMD",
+      "unit": "C",
+      "fecha_mercado": "2026-12-09",
+      "logged_at": "2026-12-09T02:19:10.929488+00:00",
+      "model_peak": 12.1,
+      "empirico_peak": 8.4,
+      "peak_final": 10.5,
+      "sigma": 1.603,
+      "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "amsterdam",
+      "name": "Amsterdam",
+      "station": "EHAM",
+      "unit": "C",
+      "fecha_mercado": "2026-12-09",
+      "logged_at": "2026-12-09T02:19:11.915186+00:00",
+      "model_peak": 11.7,
+      "empirico_peak": 8.5,
+      "peak_final": 10.4,
+      "sigma": 1.603,
+      "mejor_bucket": {
+        "bucket": "12C",
+        "price": 0.135,
+        "prob": 0.151,
+        "ev": 0.12,
+        "kelly": 0.0047,
+        "volume": 3098.0,
+        "confianza": "moderado",
+        "market_id": "7651496",
+        "range": [
+          12.0,
+          12.0
+        ]
+      },
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "warsaw",
+      "name": "Warsaw",
+      "station": "EPWA",
+      "unit": "C",
+      "fecha_mercado": "2026-12-09",
+      "logged_at": "2026-12-09T02:19:12.584108+00:00",
+      "model_peak": 1.2,
+      "empirico_peak": 0.5,
+      "peak_final": 1.1,
+      "sigma": 1.603,
+      "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "lucknow",
+      "name": "Lucknow",
+      "station": "VILK",
+      "unit": "C",
+      "fecha_mercado": "2026-12-09",
+      "logged_at": "2026-12-09T02:20:50.021442+00:00",
+      "model_peak": 25.9,
+      "empirico_peak": 20.6,
+      "peak_final": 23.5,
+      "sigma": 1.603,
+      "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "tel-aviv",
+      "name": "Tel Aviv",
+      "station": "LLBG",
+      "unit": "C",
+      "fecha_mercado": "2026-12-09",
+      "logged_at": "2026-12-09T02:20:50.528816+00:00",
+      "model_peak": 14.4,
+      "empirico_peak": 14.9,
+      "peak_final": 14.9,
+      "sigma": 1.603,
+      "mejor_bucket": {
+        "bucket": "16C",
+        "price": 0.12,
+        "prob": 0.195,
+        "ev": 0.625,
+        "kelly": 0.0213,
+        "volume": 780.0,
+        "confianza": "moderado",
+        "market_id": "7651282",
+        "range": [
+          16.0,
+          16.0
+        ]
+      },
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "paris-le-bourget",
+      "name": "Paris (Le Bourget)",
+      "station": "LFPB",
+      "unit": "C",
+      "fecha_mercado": "2026-12-09",
+      "logged_at": "2026-12-09T02:21:39.802405+00:00",
+      "model_peak": 12.0,
+      "empirico_peak": 7.8,
+      "peak_final": 10.2,
+      "sigma": 1.603,
+      "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "milan",
+      "name": "Milan",
+      "station": "LIMC",
+      "unit": "C",
+      "fecha_mercado": "2026-12-09",
+      "logged_at": "2026-12-09T02:21:40.394225+00:00",
+      "model_peak": 8.9,
+      "empirico_peak": 5.6,
+      "peak_final": 7.6,
+      "sigma": 1.603,
+      "mejor_bucket": {
+        "bucket": "8C",
+        "price": 0.155,
+        "prob": 0.238,
+        "ev": 0.533,
+        "kelly": 0.0244,
+        "volume": 2413.0,
+        "confianza": "moderado",
+        "market_id": "7651338",
+        "range": [
+          8.0,
+          8.0
+        ]
+      },
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "helsinki",
+      "name": "Helsinki",
+      "station": "EFHK",
+      "unit": "C",
+      "fecha_mercado": "2026-12-09",
+      "logged_at": "2026-12-09T02:21:42.787279+00:00",
+      "model_peak": 1.3,
+      "empirico_peak": 0.6,
+      "peak_final": 1.3,
+      "sigma": 1.603,
+      "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "istanbul",
+      "name": "Istanbul",
+      "station": "LTFM",
+      "unit": "C",
+      "fecha_mercado": "2026-12-09",
+      "logged_at": "2026-12-09T02:21:43.403745+00:00",
+      "model_peak": 7.4,
+      "empirico_peak": 9.1,
+      "peak_final": 8.6,
+      "sigma": 1.603,
+      "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "moscow",
+      "name": "Moscow",
+      "station": "UUWW",
+      "unit": "C",
+      "fecha_mercado": "2026-12-09",
+      "logged_at": "2026-12-09T02:21:43.984099+00:00",
+      "model_peak": -0.7,
+      "empirico_peak": 0.3,
+      "peak_final": 0.1,
+      "sigma": 1.603,
+      "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "cape-town",
+      "name": "Cape Town",
+      "station": "FACT",
+      "unit": "C",
+      "fecha_mercado": "2026-12-09",
+      "logged_at": "2026-12-09T02:22:06.681742+00:00",
+      "model_peak": null,
+      "empirico_peak": 26.1,
+      "peak_final": 26.4,
+      "sigma": 1.603,
+      "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "jeddah",
+      "name": "Jeddah",
+      "station": "OEJN",
+      "unit": "C",
+      "fecha_mercado": "2026-12-09",
+      "logged_at": "2026-12-09T02:22:28.337713+00:00",
+      "model_peak": null,
+      "empirico_peak": 26.8,
+      "peak_final": 27.1,
+      "sigma": 1.603,
+      "mejor_bucket": {
+        "bucket": "26C",
+        "price": 0.095,
+        "prob": 0.195,
+        "ev": 1.052,
+        "kelly": 0.0276,
+        "volume": 526.0,
+        "confianza": "cautela",
+        "market_id": "7651538",
+        "range": [
+          26.0,
+          26.0
+        ]
+      },
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "karachi",
+      "name": "Karachi",
+      "station": "OPKC",
+      "unit": "C",
+      "fecha_mercado": "2026-12-09",
+      "logged_at": "2026-12-09T02:22:28.891251+00:00",
+      "model_peak": 30.8,
+      "empirico_peak": 30.9,
+      "peak_final": 31.1,
+      "sigma": 1.603,
+      "mejor_bucket": {
+        "bucket": "30C",
+        "price": 0.08,
+        "prob": 0.195,
+        "ev": 1.437,
+        "kelly": 0.0312,
+        "volume": 561.0,
+        "confianza": "cautela",
+        "market_id": "7651608",
+        "range": [
+          30.0,
+          30.0
+        ]
+      },
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "jakarta",
+      "name": "Jakarta",
+      "station": "WIHH",
+      "unit": "C",
+      "fecha_mercado": "2026-12-09",
+      "logged_at": "2026-12-09T02:22:32.582603+00:00",
+      "model_peak": 34.2,
+      "empirico_peak": 34.8,
+      "peak_final": 34.8,
+      "sigma": 1.603,
+      "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "qingdao",
+      "name": "Qingdao",
+      "station": "ZSQD",
+      "unit": "C",
+      "fecha_mercado": "2026-12-09",
+      "logged_at": "2026-12-09T02:23:55.296192+00:00",
+      "model_peak": 3.9,
+      "empirico_peak": 4.4,
+      "peak_final": 4.4,
       "sigma": 1.603,
       "mejor_bucket": null,
       "resolved": false,
