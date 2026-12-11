@@ -208215,13 +208215,17 @@
           22.0
         ]
       },
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
-      "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "resolved": true,
+      "actual_temp": 20.9,
+      "winning_bucket": "Will the highest temperature in Hong Kong be 22°C on December 10?",
+      "pick_won": true,
+      "forecast_error": 2.0,
+      "resolved_at": "2026-12-11T14:05:37.801387+00:00",
+      "crps": 1.2586,
+      "winning_range": [
+        22.0,
+        22.0
+      ]
     },
     {
       "slug": "busan",
@@ -208455,13 +208459,17 @@
           49.0
         ]
       },
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
-      "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "resolved": true,
+      "actual_temp": 48.8,
+      "winning_bucket": "Will the highest temperature in New York City be between 48-49°F on December 10?",
+      "pick_won": true,
+      "forecast_error": 2.5,
+      "resolved_at": "2026-12-11T14:05:37.926028+00:00",
+      "crps": 1.4874,
+      "winning_range": [
+        48.0,
+        49.0
+      ]
     },
     {
       "slug": "chicago",
@@ -208475,13 +208483,17 @@
       "peak_final": 45.0,
       "sigma": 3.048,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 44.2,
+      "winning_bucket": "Will the highest temperature in Chicago be between 44-45°F on December 10?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": 0.8,
+      "resolved_at": "2026-12-11T14:05:38.044125+00:00",
+      "crps": 0.7956,
+      "winning_range": [
+        44.0,
+        45.0
+      ]
     },
     {
       "slug": "miami",
@@ -208508,13 +208520,17 @@
           85.0
         ]
       },
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
-      "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "resolved": true,
+      "actual_temp": 85.9,
+      "winning_bucket": "Will the highest temperature in Miami be between 86-87°F on December 10?",
+      "pick_won": false,
+      "forecast_error": -1.4,
+      "resolved_at": "2026-12-11T14:05:38.167853+00:00",
+      "crps": 0.9644,
+      "winning_range": [
+        86.0,
+        87.0
+      ]
     },
     {
       "slug": "dallas",
@@ -208528,13 +208544,17 @@
       "peak_final": 60.9,
       "sigma": 3.048,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 63.0,
+      "winning_bucket": "Will the highest temperature in Dallas be between 62-63°F on December 10?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": -2.1,
+      "resolved_at": "2026-12-11T14:05:38.415266+00:00",
+      "crps": 1.2677,
+      "winning_range": [
+        62.0,
+        63.0
+      ]
     },
     {
       "slug": "atlanta",
@@ -208548,13 +208568,17 @@
       "peak_final": 60.0,
       "sigma": 3.048,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 57.8,
+      "winning_bucket": "Will the highest temperature in Atlanta be between 58-59°F on December 10?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": 2.2,
+      "resolved_at": "2026-12-11T14:05:38.532159+00:00",
+      "crps": 1.3197,
+      "winning_range": [
+        58.0,
+        59.0
+      ]
     },
     {
       "slug": "houston",
@@ -208568,13 +208592,17 @@
       "peak_final": 61.8,
       "sigma": 3.048,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 69.2,
+      "winning_bucket": "Will the highest temperature in Houston be between 68-69°F on December 10?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": -7.4,
+      "resolved_at": "2026-12-11T14:05:38.654102+00:00",
+      "crps": 5.6956,
+      "winning_range": [
+        68.0,
+        69.0
+      ]
     },
     {
       "slug": "london",
@@ -208588,13 +208616,17 @@
       "peak_final": 13.9,
       "sigma": 1.603,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 12.9,
+      "winning_bucket": "Will the highest temperature in London be 13°C on December 10?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": 1.0,
+      "resolved_at": "2026-12-11T14:05:38.780626+00:00",
+      "crps": 0.6157,
+      "winning_range": [
+        13.0,
+        13.0
+      ]
     },
     {
       "slug": "paris",
@@ -208621,13 +208653,17 @@
           13.0
         ]
       },
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
-      "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "resolved": true,
+      "actual_temp": 12.0,
+      "winning_bucket": "Will the highest temperature in Paris be 12°C on December 10?",
+      "pick_won": false,
+      "forecast_error": 0.3,
+      "resolved_at": "2026-12-11T14:05:38.896050+00:00",
+      "crps": 0.3969,
+      "winning_range": [
+        12.0,
+        12.0
+      ]
     },
     {
       "slug": "munich",
@@ -208641,13 +208677,17 @@
       "peak_final": 6.7,
       "sigma": 1.603,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 7.9,
+      "winning_bucket": "Will the highest temperature in Munich be 8°C on December 10?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": -1.2,
+      "resolved_at": "2026-12-11T14:05:39.020617+00:00",
+      "crps": 0.7171,
+      "winning_range": [
+        8.0,
+        8.0
+      ]
     },
     {
       "slug": "ankara",
@@ -208709,13 +208749,17 @@
       "peak_final": 11.9,
       "sigma": 1.603,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 11.0,
+      "winning_bucket": "Will the highest temperature in Amsterdam be 11°C on December 10?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": 0.9,
+      "resolved_at": "2026-12-11T14:05:39.153482+00:00",
+      "crps": 0.5711,
+      "winning_range": [
+        11.0,
+        11.0
+      ]
     },
     {
       "slug": "warsaw",
@@ -208814,13 +208858,17 @@
           7.0
         ]
       },
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
-      "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "resolved": true,
+      "actual_temp": 8.9,
+      "winning_bucket": "Will the highest temperature in Toronto be 9°C on December 10?",
+      "pick_won": false,
+      "forecast_error": -0.9,
+      "resolved_at": "2026-12-11T14:05:39.281511+00:00",
+      "crps": 0.5711,
+      "winning_range": [
+        9.0,
+        9.0
+      ]
     },
     {
       "slug": "sao-paulo",
@@ -208847,13 +208895,17 @@
           29.0
         ]
       },
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
-      "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "resolved": true,
+      "actual_temp": 25.9,
+      "winning_bucket": "Will the highest temperature in Sao Paulo be 26°C on December 10?",
+      "pick_won": false,
+      "forecast_error": 3.3,
+      "resolved_at": "2026-12-11T14:05:39.420120+00:00",
+      "crps": 2.4188,
+      "winning_range": [
+        26.0,
+        26.0
+      ]
     },
     {
       "slug": "buenos-aires",
@@ -208867,13 +208919,17 @@
       "peak_final": 25.5,
       "sigma": 1.603,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 29.0,
+      "winning_bucket": "Will the highest temperature in Buenos Aires be 29°C on December 10?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": -3.5,
+      "resolved_at": "2026-12-11T14:05:39.542587+00:00",
+      "crps": 2.612,
+      "winning_range": [
+        29.0,
+        29.0
+      ]
     },
     {
       "slug": "austin",
@@ -208887,13 +208943,17 @@
       "peak_final": 58.4,
       "sigma": 3.048,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 67.9,
+      "winning_bucket": "Will the highest temperature in Austin be between 68-69°F on December 10?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": -9.5,
+      "resolved_at": "2026-12-11T14:05:39.689327+00:00",
+      "crps": 7.7819,
+      "winning_range": [
+        68.0,
+        69.0
+      ]
     },
     {
       "slug": "mexico-city",
@@ -208920,13 +208980,17 @@
           23.0
         ]
       },
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
-      "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "resolved": true,
+      "actual_temp": 25.0,
+      "winning_bucket": "Will the highest temperature in Mexico City be 22°C on December 10?",
+      "pick_won": false,
+      "forecast_error": -0.1,
+      "resolved_at": "2026-12-11T14:05:39.802379+00:00",
+      "crps": 0.3771,
+      "winning_range": [
+        22.0,
+        22.0
+      ]
     },
     {
       "slug": "paris-le-bourget",
@@ -208973,13 +209037,17 @@
           10.0
         ]
       },
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
-      "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "resolved": true,
+      "actual_temp": 9.9,
+      "winning_bucket": "Will the highest temperature in Milan be 10°C on December 10?",
+      "pick_won": true,
+      "forecast_error": -1.4,
+      "resolved_at": "2026-12-11T14:05:40.079451+00:00",
+      "crps": 0.8336,
+      "winning_range": [
+        10.0,
+        10.0
+      ]
     },
     {
       "slug": "helsinki",
@@ -209189,13 +209257,17 @@
       "peak_final": 32.8,
       "sigma": 1.603,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 32.0,
+      "winning_bucket": "Will the highest temperature in Panama City be 32°C on December 10?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": 0.8,
+      "resolved_at": "2026-12-11T14:05:40.305873+00:00",
+      "crps": 0.5307,
+      "winning_range": [
+        32.0,
+        32.0
+      ]
     },
     {
       "slug": "jakarta",
@@ -209229,13 +209301,17 @@
       "peak_final": 51.1,
       "sigma": 3.048,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 57.8,
+      "winning_bucket": "Will the highest temperature in Seattle be between 58-59°F on December 10?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": -6.7,
+      "resolved_at": "2026-12-11T14:05:40.535363+00:00",
+      "crps": 5.0103,
+      "winning_range": [
+        58.0,
+        59.0
+      ]
     },
     {
       "slug": "los-angeles",
@@ -209249,13 +209325,17 @@
       "peak_final": 77.4,
       "sigma": 3.048,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 80.2,
+      "winning_bucket": "Will the highest temperature in Los Angeles be between 80-81°F on December 10?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": -2.8,
+      "resolved_at": "2026-12-11T14:05:40.643349+00:00",
+      "crps": 1.6719,
+      "winning_range": [
+        80.0,
+        81.0
+      ]
     },
     {
       "slug": "denver",
@@ -209269,13 +209349,17 @@
       "peak_final": 53.2,
       "sigma": 3.048,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 55.8,
+      "winning_bucket": "Will the highest temperature in Denver be between 56-57°F on December 10?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": -2.6,
+      "resolved_at": "2026-12-11T14:05:40.781247+00:00",
+      "crps": 1.5471,
+      "winning_range": [
+        56.0,
+        57.0
+      ]
     },
     {
       "slug": "paris",
@@ -209720,13 +209804,17 @@
           57.0
         ]
       },
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
-      "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "resolved": true,
+      "actual_temp": 54.0,
+      "winning_bucket": "Will the highest temperature in San Francisco be between 54-55°F on December 10?",
+      "pick_won": false,
+      "forecast_error": 0.6,
+      "resolved_at": "2026-12-11T14:05:40.909960+00:00",
+      "crps": 0.7593,
+      "winning_range": [
+        54.0,
+        55.0
+      ]
     },
     {
       "slug": "paris-le-bourget",
@@ -210162,6 +210250,457 @@
       "model_peak": 3.0,
       "empirico_peak": 4.4,
       "peak_final": 4.0,
+      "sigma": 1.603,
+      "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "nyc",
+      "name": "New York City",
+      "station": "KLGA",
+      "unit": "F",
+      "fecha_mercado": "2026-12-11",
+      "logged_at": "2026-12-11T13:56:12.981500+00:00",
+      "model_peak": 49.9,
+      "empirico_peak": 49.6,
+      "peak_final": 50.4,
+      "sigma": 3.048,
+      "mejor_bucket": {
+        "bucket": "52-53F",
+        "price": 0.1,
+        "prob": 0.103,
+        "ev": 0.03,
+        "kelly": 0.0008,
+        "volume": 4519.0,
+        "confianza": "moderado",
+        "market_id": "7699013",
+        "range": [
+          52.0,
+          53.0
+        ]
+      },
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "chicago",
+      "name": "Chicago",
+      "station": "KORD",
+      "unit": "F",
+      "fecha_mercado": "2026-12-11",
+      "logged_at": "2026-12-11T13:56:14.395724+00:00",
+      "model_peak": 41.9,
+      "empirico_peak": 33.7,
+      "peak_final": 38.5,
+      "sigma": 3.048,
+      "mejor_bucket": {
+        "bucket": "40-41F",
+        "price": 0.085,
+        "prob": 0.105,
+        "ev": 0.238,
+        "kelly": 0.0055,
+        "volume": 3390.0,
+        "confianza": "cautela",
+        "market_id": "7698892",
+        "range": [
+          40.0,
+          41.0
+        ]
+      },
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "miami",
+      "name": "Miami",
+      "station": "KMIA",
+      "unit": "F",
+      "fecha_mercado": "2026-12-11",
+      "logged_at": "2026-12-11T13:56:14.988493+00:00",
+      "model_peak": 72.4,
+      "empirico_peak": 71.1,
+      "peak_final": 72.4,
+      "sigma": 3.048,
+      "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "dallas",
+      "name": "Dallas",
+      "station": "KDAL",
+      "unit": "F",
+      "fecha_mercado": "2026-12-11",
+      "logged_at": "2026-12-11T13:57:01.503280+00:00",
+      "model_peak": null,
+      "empirico_peak": 62.2,
+      "peak_final": 62.9,
+      "sigma": 3.048,
+      "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "seattle",
+      "name": "Seattle",
+      "station": "KSEA",
+      "unit": "F",
+      "fecha_mercado": "2026-12-11",
+      "logged_at": "2026-12-11T13:57:02.088446+00:00",
+      "model_peak": 44.2,
+      "empirico_peak": 45.6,
+      "peak_final": 45.6,
+      "sigma": 3.048,
+      "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "atlanta",
+      "name": "Atlanta",
+      "station": "KATL",
+      "unit": "F",
+      "fecha_mercado": "2026-12-11",
+      "logged_at": "2026-12-11T13:57:25.781760+00:00",
+      "model_peak": 52.2,
+      "empirico_peak": 51.7,
+      "peak_final": 52.6,
+      "sigma": 3.048,
+      "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "houston",
+      "name": "Houston",
+      "station": "KHOU",
+      "unit": "F",
+      "fecha_mercado": "2026-12-11",
+      "logged_at": "2026-12-11T13:57:26.458226+00:00",
+      "model_peak": 67.7,
+      "empirico_peak": 57.3,
+      "peak_final": 63.2,
+      "sigma": 3.048,
+      "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "los-angeles",
+      "name": "Los Angeles",
+      "station": "KLAX",
+      "unit": "F",
+      "fecha_mercado": "2026-12-11",
+      "logged_at": "2026-12-11T13:57:30.160454+00:00",
+      "model_peak": 69.2,
+      "empirico_peak": 62.5,
+      "peak_final": 66.5,
+      "sigma": 3.048,
+      "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "denver",
+      "name": "Denver",
+      "station": "KBKF",
+      "unit": "F",
+      "fecha_mercado": "2026-12-11",
+      "logged_at": "2026-12-11T13:57:30.825879+00:00",
+      "model_peak": 58.7,
+      "empirico_peak": 49.7,
+      "peak_final": 54.9,
+      "sigma": 3.048,
+      "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "london",
+      "name": "London",
+      "station": "EGLC",
+      "unit": "C",
+      "fecha_mercado": "2026-12-11",
+      "logged_at": "2026-12-11T13:57:52.457805+00:00",
+      "model_peak": 10.2,
+      "empirico_peak": 7.3,
+      "peak_final": 9.0,
+      "sigma": 1.603,
+      "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "toronto",
+      "name": "Toronto",
+      "station": "CYYZ",
+      "unit": "C",
+      "fecha_mercado": "2026-12-11",
+      "logged_at": "2026-12-11T14:00:44.593089+00:00",
+      "model_peak": 6.0,
+      "empirico_peak": 6.2,
+      "peak_final": 6.4,
+      "sigma": 1.603,
+      "mejor_bucket": {
+        "bucket": "7C",
+        "price": 0.15,
+        "prob": 0.229,
+        "ev": 0.526,
+        "kelly": 0.0232,
+        "volume": 1212.0,
+        "confianza": "moderado",
+        "market_id": "7699913",
+        "range": [
+          7.0,
+          7.0
+        ]
+      },
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "sao-paulo",
+      "name": "Sao Paulo",
+      "station": "SBGR",
+      "unit": "C",
+      "fecha_mercado": "2026-12-11",
+      "logged_at": "2026-12-11T14:00:45.534776+00:00",
+      "model_peak": 29.0,
+      "empirico_peak": 31.6,
+      "peak_final": 30.6,
+      "sigma": 1.603,
+      "mejor_bucket": {
+        "bucket": "31C",
+        "price": 0.095,
+        "prob": 0.238,
+        "ev": 1.501,
+        "kelly": 0.0394,
+        "volume": 2112.0,
+        "confianza": "cautela",
+        "market_id": "7699891",
+        "range": [
+          31.0,
+          31.0
+        ]
+      },
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "buenos-aires",
+      "name": "Buenos Aires",
+      "station": "SAEZ",
+      "unit": "C",
+      "fecha_mercado": "2026-12-11",
+      "logged_at": "2026-12-11T14:00:47.579935+00:00",
+      "model_peak": 26.6,
+      "empirico_peak": 27.7,
+      "peak_final": 27.4,
+      "sigma": 1.603,
+      "mejor_bucket": {
+        "bucket": "28C",
+        "price": 0.09,
+        "prob": 0.229,
+        "ev": 1.543,
+        "kelly": 0.0381,
+        "volume": 1368.0,
+        "confianza": "cautela",
+        "market_id": "7699901",
+        "range": [
+          28.0,
+          28.0
+        ]
+      },
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "wellington",
+      "name": "Wellington",
+      "station": "NZWN",
+      "unit": "C",
+      "fecha_mercado": "2026-12-12",
+      "logged_at": "2026-12-11T14:00:48.069729+00:00",
+      "model_peak": 20.8,
+      "empirico_peak": 19.9,
+      "peak_final": 20.6,
+      "sigma": 1.603,
+      "mejor_bucket": {
+        "bucket": "21C",
+        "price": 0.205,
+        "prob": 0.238,
+        "ev": 0.159,
+        "kelly": 0.0103,
+        "volume": 3372.0,
+        "confianza": "escalable",
+        "market_id": "7717552",
+        "range": [
+          21.0,
+          21.0
+        ]
+      },
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "austin",
+      "name": "Austin",
+      "station": "KAUS",
+      "unit": "F",
+      "fecha_mercado": "2026-12-11",
+      "logged_at": "2026-12-11T14:00:48.608842+00:00",
+      "model_peak": 67.6,
+      "empirico_peak": 42.7,
+      "peak_final": 55.8,
+      "sigma": 3.048,
+      "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "san-francisco",
+      "name": "San Francisco",
+      "station": "KSFO",
+      "unit": "F",
+      "fecha_mercado": "2026-12-11",
+      "logged_at": "2026-12-11T14:00:49.202345+00:00",
+      "model_peak": 55.2,
+      "empirico_peak": 56.2,
+      "peak_final": 56.4,
+      "sigma": 3.048,
+      "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "mexico-city",
+      "name": "Mexico City",
+      "station": "MMMX",
+      "unit": "C",
+      "fecha_mercado": "2026-12-11",
+      "logged_at": "2026-12-11T14:01:10.710868+00:00",
+      "model_peak": null,
+      "empirico_peak": 20.1,
+      "peak_final": 20.4,
+      "sigma": 1.603,
+      "mejor_bucket": {
+        "bucket": "21C",
+        "price": 0.14,
+        "prob": 0.229,
+        "ev": 0.635,
+        "kelly": 0.0258,
+        "volume": 3182.0,
+        "confianza": "moderado",
+        "market_id": "7699967",
+        "range": [
+          21.0,
+          21.0
+        ]
+      },
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "panama-city",
+      "name": "Panama City",
+      "station": "MPMG",
+      "unit": "C",
+      "fecha_mercado": "2026-12-11",
+      "logged_at": "2026-12-11T14:03:03.277082+00:00",
+      "model_peak": 31.0,
+      "empirico_peak": 33.1,
+      "peak_final": 32.3,
       "sigma": 1.603,
       "mejor_bucket": null,
       "resolved": false,
