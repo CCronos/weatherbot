@@ -222469,6 +222469,125 @@
       "forecast_error": null,
       "resolved_at": null,
       "crps": null
+    },
+    {
+      "slug": "seoul",
+      "name": "Seoul",
+      "station": "RKSI",
+      "unit": "C",
+      "fecha_mercado": "2026-12-20",
+      "logged_at": "2026-12-19T15:44:32.454904+00:00",
+      "model_peak": null,
+      "empirico_peak": 0.8,
+      "peak_final": 1.1,
+      "sigma": 1.603,
+      "mejor_bucket": {
+        "bucket": "3C",
+        "price": 0.095,
+        "prob": 0.124,
+        "ev": 0.306,
+        "kelly": 0.008,
+        "volume": 2871.0,
+        "confianza": "cautela",
+        "market_id": "7895729",
+        "range": [
+          3.0,
+          3.0
+        ]
+      },
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "tokyo",
+      "name": "Tokyo",
+      "station": "RJTT",
+      "unit": "C",
+      "fecha_mercado": "2026-12-20",
+      "logged_at": "2026-12-19T15:44:54.219929+00:00",
+      "model_peak": 11.1,
+      "empirico_peak": 13.6,
+      "peak_final": 12.6,
+      "sigma": 1.98,
+      "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "wellington",
+      "name": "Wellington",
+      "station": "NZWN",
+      "unit": "C",
+      "fecha_mercado": "2026-12-20",
+      "logged_at": "2026-12-19T15:45:47.171489+00:00",
+      "model_peak": 18.1,
+      "empirico_peak": 18.9,
+      "peak_final": 18.8,
+      "sigma": 1.603,
+      "mejor_bucket": {
+        "bucket": "21C",
+        "price": 0.065,
+        "prob": 0.098,
+        "ev": 0.514,
+        "kelly": 0.0089,
+        "volume": 4186.0,
+        "confianza": "cautela",
+        "market_id": "7895753",
+        "range": [
+          21.0,
+          21.0
+        ]
+      },
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "busan",
+      "name": "Busan",
+      "station": "RKPK",
+      "unit": "C",
+      "fecha_mercado": "2026-12-20",
+      "logged_at": "2026-12-19T15:47:09.255990+00:00",
+      "model_peak": 8.7,
+      "empirico_peak": 9.9,
+      "peak_final": 9.6,
+      "sigma": 1.603,
+      "mejor_bucket": {
+        "bucket": "8C",
+        "price": 0.11,
+        "prob": 0.151,
+        "ev": 0.374,
+        "kelly": 0.0116,
+        "volume": 1203.0,
+        "confianza": "moderado",
+        "market_id": "7895968",
+        "range": [
+          8.0,
+          8.0
+        ]
+      },
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
     }
   ]
 }
