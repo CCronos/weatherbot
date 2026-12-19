@@ -220376,13 +220376,17 @@
       "peak_final": 11.4,
       "sigma": 1.603,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 10.9,
+      "winning_bucket": "Will the highest temperature in London be 11°C on December 18?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": 0.5,
+      "resolved_at": "2026-12-19T04:10:05.815521+00:00",
+      "crps": 0.4363,
+      "winning_range": [
+        11.0,
+        11.0
+      ]
     },
     {
       "slug": "paris",
@@ -220409,13 +220413,17 @@
           12.0
         ]
       },
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
-      "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "resolved": true,
+      "actual_temp": 11.1,
+      "winning_bucket": "Will the highest temperature in Paris be 11°C on December 18?",
+      "pick_won": false,
+      "forecast_error": -0.6,
+      "resolved_at": "2026-12-19T04:10:05.939584+00:00",
+      "crps": 0.4632,
+      "winning_range": [
+        11.0,
+        11.0
+      ]
     },
     {
       "slug": "munich",
@@ -220442,13 +220450,17 @@
           3.0
         ]
       },
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
-      "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "resolved": true,
+      "actual_temp": 2.0,
+      "winning_bucket": "Will the highest temperature in Munich be 2°C on December 18?",
+      "pick_won": false,
+      "forecast_error": 2.9,
+      "resolved_at": "2026-12-19T04:10:06.080932+00:00",
+      "crps": 2.0403,
+      "winning_range": [
+        2.0,
+        2.0
+      ]
     },
     {
       "slug": "madrid",
@@ -220499,13 +220511,17 @@
       "peak_final": 12.0,
       "sigma": 1.603,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 11.0,
+      "winning_bucket": "Will the highest temperature in Amsterdam be 11°C on December 18?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": 1.0,
+      "resolved_at": "2026-12-19T04:10:06.226082+00:00",
+      "crps": 0.6157,
+      "winning_range": [
+        11.0,
+        11.0
+      ]
     },
     {
       "slug": "warsaw",
@@ -220532,13 +220548,17 @@
           3.0
         ]
       },
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
-      "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "resolved": true,
+      "actual_temp": 3.9,
+      "winning_bucket": "Will the highest temperature in Warsaw be 5°C on December 18?",
+      "pick_won": false,
+      "forecast_error": 0.0,
+      "resolved_at": "2026-12-19T04:10:06.345848+00:00",
+      "crps": 0.3746,
+      "winning_range": [
+        5.0,
+        5.0
+      ]
     },
     {
       "slug": "tel-aviv",
@@ -220622,13 +220642,17 @@
           8.0
         ]
       },
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
-      "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "resolved": true,
+      "actual_temp": 6.0,
+      "winning_bucket": "Will the highest temperature in Milan be 6°C on December 18?",
+      "pick_won": false,
+      "forecast_error": 4.0,
+      "resolved_at": "2026-12-19T04:10:06.588940+00:00",
+      "crps": 3.1021,
+      "winning_range": [
+        6.0,
+        6.0
+      ]
     },
     {
       "slug": "helsinki",
@@ -220928,13 +220952,17 @@
           29.0
         ]
       },
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
-      "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "resolved": true,
+      "actual_temp": 30.9,
+      "winning_bucket": "Will the highest temperature in Sao Paulo be 31°C on December 18?",
+      "pick_won": false,
+      "forecast_error": -1.2,
+      "resolved_at": "2026-12-19T04:10:06.852281+00:00",
+      "crps": 0.7171,
+      "winning_range": [
+        31.0,
+        31.0
+      ]
     },
     {
       "slug": "buenos-aires",
@@ -220961,13 +220989,17 @@
           29.0
         ]
       },
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
-      "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "resolved": true,
+      "actual_temp": 30.0,
+      "winning_bucket": "Will the highest temperature in Buenos Aires be 30°C on December 18?",
+      "pick_won": false,
+      "forecast_error": -1.9,
+      "resolved_at": "2026-12-19T04:10:06.975912+00:00",
+      "crps": 1.181,
+      "winning_range": [
+        30.0,
+        30.0
+      ]
     },
     {
       "slug": "austin",
@@ -221995,6 +222027,79 @@
           32.0
         ]
       },
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "london",
+      "name": "London",
+      "station": "EGLC",
+      "unit": "C",
+      "fecha_mercado": "2026-12-19",
+      "logged_at": "2026-12-19T04:08:45.340038+00:00",
+      "model_peak": 10.6,
+      "empirico_peak": 9.9,
+      "peak_final": 10.6,
+      "sigma": 1.603,
+      "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "sao-paulo",
+      "name": "Sao Paulo",
+      "station": "SBGR",
+      "unit": "C",
+      "fecha_mercado": "2026-12-19",
+      "logged_at": "2026-12-19T04:08:54.352912+00:00",
+      "model_peak": 30.8,
+      "empirico_peak": 29.4,
+      "peak_final": 30.4,
+      "sigma": 1.603,
+      "mejor_bucket": {
+        "bucket": ">=32C",
+        "price": 0.14,
+        "prob": 0.159,
+        "ev": 0.137,
+        "kelly": 0.0056,
+        "volume": 1356.0,
+        "confianza": "moderado",
+        "market_id": "7878283",
+        "range": [
+          32.0,
+          999.0
+        ]
+      },
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "buenos-aires",
+      "name": "Buenos Aires",
+      "station": "SAEZ",
+      "unit": "C",
+      "fecha_mercado": "2026-12-19",
+      "logged_at": "2026-12-19T04:08:54.788298+00:00",
+      "model_peak": 30.7,
+      "empirico_peak": 28.2,
+      "peak_final": 29.7,
+      "sigma": 1.603,
+      "mejor_bucket": null,
       "resolved": false,
       "actual_temp": null,
       "winning_bucket": null,
