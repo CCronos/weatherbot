@@ -231083,13 +231083,17 @@
       "peak_final": 15.4,
       "sigma": 1.603,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 13.9,
+      "winning_bucket": "Will the highest temperature in London be 14°C on December 25?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": 1.5,
+      "resolved_at": "2026-12-26T05:00:39.981788+00:00",
+      "crps": 0.897,
+      "winning_range": [
+        14.0,
+        14.0
+      ]
     },
     {
       "slug": "toronto",
@@ -231123,13 +231127,17 @@
       "peak_final": 34.1,
       "sigma": 1.603,
       "mejor_bucket": null,
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
+      "resolved": true,
+      "actual_temp": 35.9,
+      "winning_bucket": "Will the highest temperature in Sao Paulo be 36°C on December 25?",
       "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "forecast_error": -1.8,
+      "resolved_at": "2026-12-26T05:00:40.503149+00:00",
+      "crps": 1.1058,
+      "winning_range": [
+        36.0,
+        36.0
+      ]
     },
     {
       "slug": "buenos-aires",
@@ -231156,13 +231164,17 @@
           30.0
         ]
       },
-      "resolved": false,
-      "actual_temp": null,
-      "winning_bucket": null,
-      "pick_won": null,
-      "forecast_error": null,
-      "resolved_at": null,
-      "crps": null
+      "resolved": true,
+      "actual_temp": 31.9,
+      "winning_bucket": "Will the highest temperature in Buenos Aires be 31°C or higher on December 25?",
+      "pick_won": false,
+      "forecast_error": -1.4,
+      "resolved_at": "2026-12-26T05:00:40.850703+00:00",
+      "crps": 0.8336,
+      "winning_range": [
+        31.0,
+        999.0
+      ]
     },
     {
       "slug": "panama-city",
@@ -232307,6 +232319,92 @@
         "range": [
           31.0,
           31.0
+        ]
+      },
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "london",
+      "name": "London",
+      "station": "EGLC",
+      "unit": "C",
+      "fecha_mercado": "2026-12-26",
+      "logged_at": "2026-12-26T04:52:00.021487+00:00",
+      "model_peak": 13.5,
+      "empirico_peak": 14.4,
+      "peak_final": 14.2,
+      "sigma": 1.603,
+      "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "sao-paulo",
+      "name": "Sao Paulo",
+      "station": "SBGR",
+      "unit": "C",
+      "fecha_mercado": "2026-12-26",
+      "logged_at": "2026-12-26T04:55:20.280420+00:00",
+      "model_peak": 37.3,
+      "empirico_peak": 30.4,
+      "peak_final": 34.1,
+      "sigma": 1.603,
+      "mejor_bucket": {
+        "bucket": "35C",
+        "price": 0.095,
+        "prob": 0.21,
+        "ev": 1.213,
+        "kelly": 0.0318,
+        "volume": 850.0,
+        "confianza": "cautela",
+        "market_id": "8021897",
+        "range": [
+          35.0,
+          35.0
+        ]
+      },
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "buenos-aires",
+      "name": "Buenos Aires",
+      "station": "SAEZ",
+      "unit": "C",
+      "fecha_mercado": "2026-12-26",
+      "logged_at": "2026-12-26T04:55:23.188242+00:00",
+      "model_peak": 29.1,
+      "empirico_peak": 27.4,
+      "peak_final": 28.5,
+      "sigma": 1.603,
+      "mejor_bucket": {
+        "bucket": "28C",
+        "price": 0.08,
+        "prob": 0.234,
+        "ev": 1.92,
+        "kelly": 0.0417,
+        "volume": 1285.0,
+        "confianza": "cautela",
+        "market_id": "8021908",
+        "range": [
+          28.0,
+          28.0
         ]
       },
       "resolved": false,
