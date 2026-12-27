@@ -234173,6 +234173,92 @@
       "forecast_error": null,
       "resolved_at": null,
       "crps": null
+    },
+    {
+      "slug": "seoul",
+      "name": "Seoul",
+      "station": "RKSI",
+      "unit": "C",
+      "fecha_mercado": "2026-12-28",
+      "logged_at": "2026-12-27T15:56:08.542283+00:00",
+      "model_peak": 3.7,
+      "empirico_peak": 6.0,
+      "peak_final": 5.1,
+      "sigma": 1.603,
+      "mejor_bucket": null,
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "tokyo",
+      "name": "Tokyo",
+      "station": "RJTT",
+      "unit": "C",
+      "fecha_mercado": "2026-12-28",
+      "logged_at": "2026-12-27T15:56:17.284805+00:00",
+      "model_peak": 9.9,
+      "empirico_peak": 8.9,
+      "peak_final": 9.7,
+      "sigma": 1.603,
+      "mejor_bucket": {
+        "bucket": "10C",
+        "price": 0.235,
+        "prob": 0.241,
+        "ev": 0.025,
+        "kelly": 0.0019,
+        "volume": 2338.0,
+        "confianza": "escalable",
+        "market_id": "8046958",
+        "range": [
+          10.0,
+          10.0
+        ]
+      },
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
+    },
+    {
+      "slug": "wellington",
+      "name": "Wellington",
+      "station": "NZWN",
+      "unit": "C",
+      "fecha_mercado": "2026-12-28",
+      "logged_at": "2026-12-27T15:57:30.914700+00:00",
+      "model_peak": null,
+      "empirico_peak": 18.9,
+      "peak_final": 19.2,
+      "sigma": 1.603,
+      "mejor_bucket": {
+        "bucket": "20C",
+        "price": 0.085,
+        "prob": 0.217,
+        "ev": 1.554,
+        "kelly": 0.0361,
+        "volume": 1304.0,
+        "confianza": "cautela",
+        "market_id": "8046898",
+        "range": [
+          20.0,
+          20.0
+        ]
+      },
+      "resolved": false,
+      "actual_temp": null,
+      "winning_bucket": null,
+      "pick_won": null,
+      "forecast_error": null,
+      "resolved_at": null,
+      "crps": null
     }
   ]
 }
